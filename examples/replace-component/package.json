@@ -10,7 +10,7 @@
     "@kepler.gl/reducers": "^3.1.9",
     "@kepler.gl/schemas": "^3.1.9",
     "@kepler.gl/styles": "^3.1.9",
-    "esbuild": "^0.25.0",
+    "esbuild": "^0.28.1",
     "global": "^4.3.0",
     "react": "^18.2.0",
     "react-dom": "^18.2.0",
